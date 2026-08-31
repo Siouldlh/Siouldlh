@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: PilotKiné — making financial management easier for physiotherapists<br>👯 I’m looking to collaborate on: HealthTech & tools built for physiotherapists<br>🤝 I’m looking for help with: Building smarter tools for independent physios<br>🌱 I’m currently learning: Full-stack development, AI agents & automation<br>💬 Ask me about: Physiotherapy, financial management & building useful tools<br>⚡ Fun fact: I started coding because spreadsheets weren't enough.<br><br>La dernière est plutôt sympa pour ton profil : elle raconte en une phrase pourquoi tu développes et fait directement le lien avec PilotKiné.
+🔭 I’m currently working on: PilotKiné — making financial management easier for physiotherapists<br>👯 I’m looking to collaborate on: HealthTech & tools built for physiotherapists<br>🤝 I’m looking for help with: Building smarter tools for independent physios<br>🌱 I’m currently learning: Full-stack development, AI agents & automation<br>💬 Ask me about: Physiotherapy, financial management & building useful tools<br>⚡ Fun fact: I started coding because spreadsheets weren't enough.<br><br>
 
 
 # 💻 Tech Stack:
