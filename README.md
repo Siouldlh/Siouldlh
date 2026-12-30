@@ -1,11 +1,11 @@
 ### Hi, I'm Louis.
 
-I'm a physiotherapist in France, and I build software that gives people their time back.
+Self-taught developer since 2018. It started with a passion for networks and servers, then Docker and Kubernetes, then building the products that run on them.
 
 **[Ubiscient](https://ubiscient.com)** · a personal AI agent that sees what is coming and deals with it now. By invitation.
 
-**[PilotKiné](https://pilotkine.fr)** · clear finances for independent physiotherapists.
+**[PilotKiné](https://pilotkine.fr)** · a finance app for independent health professionals.
 
 **[open-obd-toolkit](https://github.com/Siouldlh/open-obd-toolkit)** · open tools for car diagnostics.
 
-Mostly TypeScript and Python. I started coding because spreadsheets weren't enough.
+`TypeScript` `Python` `Docker` `Kubernetes` `Networking` `Self-hosting`
